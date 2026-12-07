@@ -1,13 +1,17 @@
-<a href="https://medmlx.org/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MedMLX/.github/main/brand/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MedMLX/.github/main/brand/banner-light.svg" />
-    <img alt="MedMLX — native medical imaging AI on Apple Silicon" src="https://raw.githubusercontent.com/MedMLX/.github/main/brand/banner-dark.svg" />
-  </picture>
-</a>
+<p align="center">
+  <a href="https://medmlx.org/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MedMLX/.github/main/brand/banner-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MedMLX/.github/main/brand/banner-light.svg" />
+      <img alt="MedMLX — native medical imaging models on Apple Silicon" src="https://raw.githubusercontent.com/MedMLX/.github/main/brand/banner-dark.svg" />
+    </picture>
+  </a>
+</p>
 
-**Joseph Sandoval** — Research Associate in Vascular & Interventional Radiology at the University of Texas Medical Branch (UTMB) and member of the [AIR Lab](https://ai-ir.org/).
+<p align="center">
+  Medical imaging AI &amp; interventional radiology · AIR Lab · University of Texas Medical Branch
+</p>
 
-I built [MedMLX](https://medmlx.org/), native medical imaging AI for Apple Silicon, and [MLX-Radiomics](https://github.com/MedMLX/mlx-radiomics). My work focuses on computer vision and clinical technology for interventional radiology.
-
-[josephsandoval.org](https://josephsandoval.org/) · [Google Scholar](https://scholar.google.com/citations?user=DB6AKw8AAAAJ) · [ORCID](https://orcid.org/0009-0008-9971-7103) · [Hugging Face](https://huggingface.co/josand) · [LinkedIn](https://www.linkedin.com/in/joseph-s-182387319/) · [X](https://x.com/sandoval_io)
+<p align="center">
+  <a href="https://josephsandoval.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sandovaljoseph/sandovaljoseph/main/assets/icons/js-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sandovaljoseph/sandovaljoseph/main/assets/icons/js-light.svg" /><img alt="josephsandoval.org" src="https://raw.githubusercontent.com/sandovaljoseph/sandovaljoseph/main/assets/icons/js-dark.svg" width="54" height="36" /></picture></a><a href="https://ai-ir.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sandovaljoseph/sandovaljoseph/main/assets/icons/air-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sandovaljoseph/sandovaljoseph/main/assets/icons/air-light.svg" /><img alt="AIR Lab" src="https://raw.githubusercontent.com/sandovaljoseph/sandovaljoseph/main/assets/icons/air-dark.svg" width="72" height="36" /></picture></a><a href="https://scholar.google.com/citations?user=DB6AKw8AAAAJ"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sandovaljoseph/sandovaljoseph/main/assets/icons/scholar-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sandovaljoseph/sandovaljoseph/main/assets/icons/scholar-light.svg" /><img alt="Google Scholar" src="https://raw.githubusercontent.com/sandovaljoseph/sandovaljoseph/main/assets/icons/scholar-dark.svg" width="54" height="36" /></picture></a><a href="https://orcid.org/0009-0008-9971-7103"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sandovaljoseph/sandovaljoseph/main/assets/icons/orcid-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sandovaljoseph/sandovaljoseph/main/assets/icons/orcid-light.svg" /><img alt="ORCID" src="https://raw.githubusercontent.com/sandovaljoseph/sandovaljoseph/main/assets/icons/orcid-dark.svg" width="54" height="36" /></picture></a><a href="https://huggingface.co/josand"><img alt="Hugging Face" src="https://raw.githubusercontent.com/sandovaljoseph/sandovaljoseph/main/assets/icons/hf.svg" width="54" height="36" /></a><a href="https://www.linkedin.com/in/joseph-s-182387319/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sandovaljoseph/sandovaljoseph/main/assets/icons/linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sandovaljoseph/sandovaljoseph/main/assets/icons/linkedin-light.svg" /><img alt="LinkedIn" src="https://raw.githubusercontent.com/sandovaljoseph/sandovaljoseph/main/assets/icons/linkedin-dark.svg" width="54" height="36" /></picture></a><a href="https://x.com/sandoval_io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sandovaljoseph/sandovaljoseph/main/assets/icons/x-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sandovaljoseph/sandovaljoseph/main/assets/icons/x-light.svg" /><img alt="X" src="https://raw.githubusercontent.com/sandovaljoseph/sandovaljoseph/main/assets/icons/x-dark.svg" width="54" height="36" /></picture></a>
+</p>
