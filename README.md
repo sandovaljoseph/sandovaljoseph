@@ -1,10 +1,6 @@
 <p align="center">
   <a href="https://medmlx.org/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MedMLX/.github/main/brand/banner-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MedMLX/.github/main/brand/banner-light.svg" />
-      <img alt="MedMLX — native medical imaging models on Apple Silicon" src="https://raw.githubusercontent.com/MedMLX/.github/main/brand/banner-dark.svg" />
-    </picture>
+    <img src="https://raw.githubusercontent.com/MedMLX/.github/main/brand/medmlx.png" width="100%" alt="MedMLX medical imaging models for Apple Silicon. SIAM head MRI, TotalSegmentator CT and Radiomics feature maps.">
   </a>
 </p>
 
